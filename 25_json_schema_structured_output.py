@@ -24,7 +24,7 @@ import anthropic
 client = anthropic.Anthropic()
 
 email = (
-    "Hi team, this is Priya Patel (priya.patel@acme.io). We're evaluating "
+    "Hi team, this is Jordan Lee (jordan.lee@example.com). We're evaluating "
     "vendors for our Q1 rollout and I'd like to see a demo of the "
     "Enterprise tier sometime next Thursday afternoon if possible."
 )
