@@ -66,6 +66,10 @@ exam's public domain structure. Nothing here is exam content — no exam
 questions, no practice tests. It's the underlying mechanism, explained the
 slow way, which happens to be organized the same way the exam blueprint is.
 
+If you are preparing for the certifications themselves, see
+[`certification-guide/`](certification-guide/README.md): where to start, how
+hard each exam is, official links, and how I prepared.
+
 ## License
 
 MIT. Use these however is useful to you.
